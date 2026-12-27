@@ -4,4 +4,4 @@
 # - It's a Dockerfile rather than a Compose `image:` so `python` and `sqlite`
 #   share one pin, which Renovate bumps in the same `research` PR as every
 #   other 3.x Python (`docker/db`, `docker/xml-schema`).
-FROM python:3.14.8-slim-bookworm@sha256:48b13b003dda20b16f9442b8475aa05fe21bf6579a8c881db92ffb4d8fd20f83
+FROM python:3.15.3-slim-bookworm@sha256:d774b04182cb28e408cc2857045ca7de23fcd4e813e901ea7c7038c0f43c8017

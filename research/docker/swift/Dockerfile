@@ -3,7 +3,7 @@
 #
 # - One stage: the runner reports this `FROM` as the image a column ran on, so
 #   it must be the one that runs.
-FROM swift:6.4.1-bookworm@sha256:966e0dce7a3b76b0533df99dd0d54b38ab989fa6592450f70a42f1a1e569c053
+FROM swift:6.4.4-bookworm@sha256:37ae0d69ba39e61cd452d1ec0f0767bbf79885a3a2049c7bb9cd81ada3831b5a
 
 # The repo's path, so the `swift-format` service, which mounts the source over
 # this copy, sees the same tree.

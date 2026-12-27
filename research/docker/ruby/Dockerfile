@@ -1,7 +1,7 @@
 # The Ruby adapter's image: the pinned official Ruby image plus the gems in
 # `Gemfile.lock` (Rails' ActiveModel, and syntax_tree for formatting),
 # installed at build time so a run needs no network.
-FROM ruby:4.0.7-slim-bookworm@sha256:ff110532f77ece9a77d75159600193852442509aa5f1314beb3c99dc4b3298b4
+FROM ruby:4.0.10-slim-bookworm@sha256:dc55d62d20a2260a19b16a2a74d12ee2adff854401b132ed3e4d44b15f0d1662
 
 WORKDIR /gems
 
