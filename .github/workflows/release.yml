@@ -73,7 +73,7 @@ jobs:
       # Maintains the rolling release PR (version bump + changelog) and, when
       # that PR is merged, tags vX.Y.Z and cuts the GitHub Release.
       - id: release
-        uses: googleapis/release-please-action@v5.0.0
+        uses: googleapis/release-please-action@v5.0.4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
