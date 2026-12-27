@@ -3,4 +3,4 @@
 #
 # - It's a Dockerfile of its own so a Renovate rule can hold it on 3.11 by
 #   file, without holding the other `python` pins.
-FROM python:3.11.17-slim-bookworm@sha256:0a310eeecf4e1f5a0743f9a6520c90c88d089c903ca5fd283f501e3a805f5f89
+FROM python:3.11.18-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254

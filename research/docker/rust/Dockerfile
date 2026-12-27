@@ -3,7 +3,7 @@
 #
 # - One stage, not a build stage plus a slim runtime: the runner reports this
 #   `FROM` as the image a column ran on, so it must be the one that runs.
-FROM rust:1.99.0-slim-bookworm@sha256:2c3a22f0a5533ea2dd5a16627bc841228151faa2d4de2644ac9987e4a2f1f2fa
+FROM rust:1.100.1-slim-bookworm@sha256:47145dcd375f5f2a29b245a79009b5a341c6001cf42e9bff5f5e5ab9f4abf16a
 
 # The slim image ships only rustc, Cargo, and the standard library.
 RUN rustup component add clippy rustfmt

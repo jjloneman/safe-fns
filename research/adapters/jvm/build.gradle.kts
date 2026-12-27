@@ -9,19 +9,19 @@
 plugins {
     application
     groovy
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
 }
 
 repositories { mavenCentral() }
 
 dependencies {
-    implementation("com.google.code.gson:gson:2.14.0")
-    implementation("com.google.guava:guava:33.7.2-jre")
-    implementation("org.apache.commons:commons-lang3:3.21.0")
-    implementation("org.apache.groovy:groovy:6.0.0")
-    implementation("org.springframework:spring-core:7.0.9")
-    implementation("org.springframework:spring-web:7.0.9")
-    implementation("tools.jackson.core:jackson-databind:3.2.3")
+    implementation("com.google.code.gson:gson:2.15.0")
+    implementation("com.google.guava:guava:33.8.0-jre")
+    implementation("org.apache.commons:commons-lang3:3.22.0")
+    implementation("org.apache.groovy:groovy:6.0.2")
+    implementation("org.springframework:spring-core:7.1.1")
+    implementation("org.springframework:spring-web:7.1.1")
+    implementation("tools.jackson.core:jackson-databind:3.3.1")
 
     // `xml-apis` repeats the JDK's own `java.xml` packages, which win anyway.
     implementation("xerces:xercesImpl:2.12.2") {

@@ -4,7 +4,7 @@
 #
 # - Python runs the `firebase-adapter` service from this same image, so the
 #   adapter can read the installed `firebase-tools` version.
-FROM node:26.11.1-trixie-slim@sha256:193fe51b64e77981119c98c2002c9e32a70e2f006fb4d25068ce0558998917f0
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 
 # `firebase-tools` 15 needs Java 21 or newer.
 RUN apt-get update \

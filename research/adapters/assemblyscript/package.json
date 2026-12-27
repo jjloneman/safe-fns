@@ -4,7 +4,7 @@
   "private": true,
   "description": "🔬 The AssemblyScript compiler the research harness builds its probes with, installed apart from both the published package and the Node adapter",
   "devDependencies": {
-    "assemblyscript": "0.28.20"
+    "assemblyscript": "0.28.21"
   },
-  "packageManager": "pnpm@12.22.0"
+  "packageManager": "pnpm@12.30.1"
 }
