@@ -92,7 +92,7 @@ jobs:
           persist-credentials: false
 
       # No `pnpm install`: the script needs only Node, which strips its types.
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
 
